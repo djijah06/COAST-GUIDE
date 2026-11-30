@@ -1,0 +1,201 @@
+question,intent,audience
+Which beach is best for toddlers in Nyali?,beach,kids
+quiet beach in diani?,beach,solo
+where can we swim safely with the kids,beach,kids
+Best beach for a group picnic,beach,groups
+Is there a free public beach in Bamburi?,beach,unspecified
+"ny good beech for a sunset walk, im travelling alone",beach,solo
+Nyali beach or Pirates beach for families?,beach,kids
+where is the white sand in Diani,beach,unspecified
+calm water beach for people who are not great swimmers,beach,unspecified
+we are 8 friends looking for a beach to hang out,beach,groups
+What are the must-see historical places in Old Town?,history,unspecified
+Is Fort Jesus good for kids?,history,kids
+where can I see the old Swahili doors,history,unspecified
+histry tour for our group of coworkers,history,groups
+Can tourists visit the Jain Temple?,history,unspecified
+"I'm alone and want to explore Old Town on foot, where do I start?",history,solo
+old port dhows,history,unspecified
+What is the story behind the Mombasa tusks?,history,unspecified
+Any old mosque I can see from the outside?,history,unspecified
+Where can our group learn about Swahili culture?,history,groups
+Where can my kids see giraffes?,wildlife,kids
+Is Haller Park worth visiting?,wildlife,unspecified
+places to see monkeys in Diani,wildlife,unspecified
+Where can we see crocodiles near Nyali?,wildlife,unspecified
+butterfly garden for toddlers,wildlife,kids
+"I'm travelling solo, any wildlife spot to visit?",wildlife,solo
+coral reef and fish trip,wildlife,unspecified
+best animal park for a school group outing,wildlife,groups
+"marine park shanzu, is it good for children",wildlife,kids
+wher can i see hippos and tortoises,wildlife,unspecified
+Where can I try authentic Swahili food?,food,unspecified
+cheap food places in Old Town,food,unspecified
+family restaurant in Nyali with a kids menu,food,kids
+where to get kahawa tungu,food,unspecified
+seafood restaurants in Diani for a group dinner,food,groups
+best biryani near Nyali,food,unspecified
+"I'm alone and hungry, quick local bites in Old Town?",food,solo
+street food ideas near Fort Jesus,food,unspecified
+Wapi tunaweza kula chakula cha pwani na watoto?,food,kids
+resturant that can host a big group,food,groups
+Things to do in Nyali on a rainy day,activity,unspecified
+any water sports for teenagers,activity,kids
+where can we watch a movie,activity,unspecified
+go karting place for our group,activity,groups
+Where can I buy souvenirs and fabrics?,activity,unspecified
+sunset dhow cruise,activity,unspecified
+"I'm by myself, what fun things can I do in Mombasa?",activity,solo
+local market to experience local life,activity,unspecified
+kid friendly activities near Bamburi,activity,kids
+group activities for a team building day,activity,groups
+"Habari, tunataka kwenda beach na watoto wadogo, ipi ni safe?",beach,kids
+Which Diani beach is less crowded on weekends? I want some peace after a hectic week,beach,unspecified
+bamburi beach vs shanzu beach which one is cleaner,beach,unspecified
+wer can i go swimming in mombasa for free,beach,unspecified
+"We're a family of five with a 3 year old and a 6 year old, which Nyali beach is easiest with small children?",beach,kids
+"beach ya kupumzika Diani, niko peke yangu",beach,solo
+Is Tiwi beach good for a day trip with friends?,beach,groups
+best beach for photos at sunrise,beach,unspecified
+Which beach has shade and a place to sit for the elderly?,beach,unspecified
+our church group of 30 wants a beach for a day out,beach,groups
+How much time do I need at Fort Jesus?,history,unspecified
+kuna historia gani ya Old Town Mombasa?,history,unspecified
+Where can I see the oldest buildings in Mombasa? Travelling alone and love history,history,solo
+walking tour spots in Old Town that kids won't get bored at,history,kids
+"mandhry mosque and jain temple, are they close to each other",history,unspecified
+historical sites for a school trip,history,groups
+wat is the best time of day to visit fort jesus,history,unspecified
+"I'm visiting with my grandparents, any cultural spots with not too much walking?",history,unspecified
+Nataka kuona ngome ya zamani Mombasa,history,unspecified
+Any heritage places my friends and I can explore in half a day?,history,groups
+"Which is better for small kids, Haller Park or Nguuni?",wildlife,kids
+where can i see animals in mombasa,wildlife,unspecified
+Naomba ushauri wa mahali pa kuona wanyama na watoto,wildlife,kids
+Is the butterfly pavilion worth it for adults without kids?,wildlife,unspecified
+snorkeling spot where you can see colorful fish,wildlife,unspecified
+"Colobus monkeys in Diani, can anyone visit?",wildlife,unspecified
+"I'm travelling alone and love nature, what wildlife places do you recommend?",wildlife,solo
+We are a group of 12 friends and want to see giraffes and hippos,wildlife,groups
+any place to see tortoises and crocodiles?,wildlife,unspecified
+"quiet nature walk, nothing too crowded",wildlife,unspecified
+Where can I find good pilau and biryani?,food,unspecified
+chakula kitamu Old Town bei poa,food,unspecified
+"I need a restaurant where kids will not be bored, in Nyali",food,kids
+where to eat mahamri and tea in the morning,food,unspecified
+best seafood place in Diani for a birthday group,food,groups
+"solo traveler here, where is good to eat alone near Fort Jesus",food,solo
+cofee spots in old town,food,unspecified
+Where do locals eat in Mombasa? Not touristy please,food,unspecified
+kids friendly resturant with space to play,food,kids
+we need a place that serves Swahili food for 15 people,food,groups
+Mnaweza kunipendekeza kitu cha kufanya Nyali jioni?,activity,unspecified
+what can we do in Diani besides the beach,activity,unspecified
+water sports near Mombasa island,activity,unspecified
+fun things for teenagers to do in Mombasa,activity,kids
+a sunset boat ride for me and my friends,activity,groups
+where to buy cheap kangas and souvenirs,activity,unspecified
+"I'm on my own this weekend, what activities are good for solo travellers?",activity,solo
+rainy day activities for kids in Nyali,activity,kids
+where is the go kart,activity,unspecified
+indoor fun for a group of coworkers,activity,groups
+"Solo trip to Diani next week, which beach feels safe to walk alone?",beach,solo
+"beach for reading a book in peace, just me",beach,solo
+"Nataka beach ya kutembea asubuhi, niko pekee yangu",beach,solo
+"We are 15 colleagues, which beach has space for games like volleyball?",beach,groups
+"friends weekend getaway, our group of 6 wants a lively beach",beach,groups
+Which beach can a youth group of 25 visit without crowding other people?,beach,groups
+Which beach is safest for a toddler who can't swim yet?,beach,kids
+"kids beach with gentle waves and clean sand, Bamburi or Nyali?",beach,kids
+is pirates beach open to the public,beach,unspecified
+cheapest way to enjoy the beach without staying at a hotel,beach,unspecified
+"I'm travelling alone, is Fort Jesus worth it or should I just walk around Old Town?",history,solo
+"solo traveller wanting to learn about Swahili history, where first?",history,solo
+Can one person join a guided history tour in Old Town?,history,solo
+"Our group of 10 wants to see Fort Jesus and Old Town together, what else is nearby?",history,groups
+history lesson trip for our Form 3 class,history,groups
+heritage walk for a team outing of 20,history,groups
+Does Fort Jesus have anything interesting for a 7 year old?,history,kids
+mombasa old port history,history,unspecified
+Wapi naweza kuona nyumba za zamani za Waswahili?,history,unspecified
+Who built Fort Jesus?,history,unspecified
+"alone in Mombasa for a day, where can I see animals?",wildlife,solo
+"I'm into birdwatching, any quiet nature spots? just me",wildlife,solo
+Our family group of 12 wants to see wildlife in one trip,wildlife,groups
+wildlife place for a corporate outing of 40,wildlife,groups
+wanyama wa porini wapi tunaweza kuona na marafiki zangu,wildlife,groups
+Is the marine park suitable for a 5 year old?,wildlife,kids
+where can my toddler see animals without too much walking,wildlife,kids
+Is feeding animals allowed at Haller Park?,wildlife,unspecified
+dolphin watching near Diani,wildlife,unspecified
+snake or crocodile park in Nyali,wildlife,unspecified
+"eating alone tonight in Nyali, any quiet restaurant?",food,solo
+"I'm a solo traveller on a budget, where can I eat well in Old Town?",food,solo
+"cheap quick lunch near Fort Jesus, just for me",food,solo
+"birthday dinner for 20 people, Swahili food in Nyali",food,groups
+Where can a group of friends share seafood platters in Diani?,food,groups
+lunch spot for a tour group of 30,food,groups
+any restaurant with a play area for toddlers in Bamburi?,food,kids
+where to find fresh mango juice and snacks,food,unspecified
+best nyama choma near Nyali,food,unspecified
+halal food in old town,food,unspecified
+"Solo traveller, how do I meet people on a fun activity?",activity,solo
+I'm alone and want something relaxing in the evening in Nyali,activity,solo
+"a fun outing for just me, nothing too crowded",activity,solo
+team building activities for 25 staff,activity,groups
+what can a group of 10 friends do together on a Saturday night?,activity,groups
+Our family reunion of 40 needs activities for all ages,activity,groups
+any activity for 8 year olds who love water?,activity,kids
+what can I do with my toddler on a rainy day?,activity,kids
+where to buy gifts to take home,activity,unspecified
+evening activities in Diani,activity,unspecified
+Is Bamburi beach safe for a 4 year old to paddle?,beach,kids
+"kids wanna swim, which beach has lifeguards?",beach,kids
+Where can our boda boda riders' club spend a Sunday at the beach?,beach,groups
+Beach for a group of 20 cousins on a budget,beach,groups
+Is it okay for a woman travelling alone to relax on Nyali beach?,beach,solo
+Which beach in Diani is best for a solo sunset?,beach,solo
+"Nyali beach, how do I get there from town?",beach,unspecified
+beach with a nice view of the ocean and not too many vendors,beach,unspecified
+"Which beach is best for swimming, Diani or Bamburi?",beach,unspecified
+pwani gani ni safi zaidi Mombasa,beach,unspecified
+Which historical place is fun for children who hate museums?,history,kids
+"my kids are 9 and 11, will they enjoy Old Town?",history,kids
+"We are 12 teachers on a study tour, what historic places should we see?",history,groups
+historical places for our friends' group trip in one afternoon,history,groups
+"I'm a photographer travelling alone, which old buildings are best to photograph?",history,solo
+Is the Old Town good for a solo morning walk?,history,solo
+Tell me about the Mombasa Tusks,history,unspecified
+what is Fort Jesus known for,history,unspecified
+"Je, Fort Jesus iko wazi kila siku?",history,unspecified
+ancient mosques in mombasa,history,unspecified
+Where can kids touch or feed animals safely?,wildlife,kids
+best place to see hippos and giraffes in a single trip with 3 children,wildlife,kids
+Where can our youth group go to see animals and learn about conservation?,wildlife,groups
+"we are 9 friends who love nature, where should we go",wildlife,groups
+"I'm travelling alone, which wildlife spot is easy to reach by matatu?",wildlife,solo
+any guided nature walks for one person?,wildlife,solo
+Is Haller Park open on weekends?,wildlife,unspecified
+Where can I see colourful fish without going deep in the water?,wildlife,unspecified
+mbuga ya wanyama karibu na Nyali,wildlife,unspecified
+"which is bigger, Haller Park or Nguuni",wildlife,unspecified
+"My son is picky, which restaurant has simple food like chips and chicken?",food,kids
+snacks for children near Mama Ngina waterfront,food,kids
+Where can we have a large family lunch with Swahili food in Old Town?,food,groups
+dinner for 12 friends in Diani with a sea view,food,groups
+"traveling alone, where can I try local street snacks safely?",food,solo
+a quiet cafe where I can sit alone with coffee in Old Town,food,solo
+where to get samosas and bhajia,food,unspecified
+Where can I eat fresh fish near the beach?,food,unspecified
+best swahili restaurant in mombasa,food,unspecified
+mgahawa mzuri Bamburi,food,unspecified
+Is there a place for kids to play and ride go karts?,activity,kids
+something fun for my 10 year old and her friends on a Saturday,activity,kids
+"Activities for a bachelor party of 10 guys, nothing wild",activity,groups
+"team outing, boat or water sports for 15 people",activity,groups
+"I'm solo and love markets, where should I go?",activity,solo
+Is a dhow cruise okay for one person?,activity,solo
+where can I buy fabrics in Bondeni,activity,unspecified
+How do I experience local life in Mombasa?,activity,unspecified
+Burudani gani Mombasa wikendi?,activity,unspecified
+any movie theatre in Mombasa,activity,unspecified
